@@ -1,0 +1,22 @@
+:root{--bg:#3550e0;--bg-deep:#2338b8;--surface:#fff;--sunk:#eef1ff;--lip:#b9c3f2;--ink:#1e2347;--soft:#4a5080;--accent:#ff5d8f;--accent-lip:#c22f63;--link:#2338b8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:#fff;font:17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(var(--bg),var(--bg-deep)) fixed var(--bg)}
+.top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:16px max(16px,env(safe-area-inset-left))}
+.brand{font:400 26px/1 "Lilita One",Impact,system-ui,sans-serif;color:#fff;text-decoration:none;letter-spacing:.02em}
+nav a{color:#e4e9ff;margin-left:16px;font-weight:700}
+main{padding:0 max(16px,env(safe-area-inset-left)) 24px;max-width:720px;margin:0 auto}
+.card{background:var(--surface);color:var(--ink);border-radius:20px;padding:24px 20px;box-shadow:0 6px 0 var(--lip)}
+h1{font:400 32px/1.15 "Lilita One",Impact,system-ui,sans-serif;margin:0 0 8px}
+h2{font-size:21px;line-height:1.25;margin:28px 0 6px}
+p,li{margin:8px 0;overflow-wrap:anywhere}
+ul{padding-left:22px}
+a{color:var(--link)}
+.meta{color:var(--soft);font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.btn{display:inline-block;padding:12px 18px;border-radius:14px;background:var(--accent);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 4px 0 var(--accent-lip)}
+.btn.alt{background:var(--sunk);color:var(--ink);box-shadow:0 4px 0 var(--lip)}
+details{background:var(--sunk);border-radius:14px;padding:4px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:800;padding:10px 0}
+footer{text-align:center;color:#e4e9ff;padding:8px 16px 32px;font-size:15px;overflow-wrap:anywhere}
+footer a{color:#fff}
