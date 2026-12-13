@@ -4,24 +4,40 @@ title: Privacy Policy
 ---
 # Privacy Policy
 
-<p class="meta">Word Puzzle · Effective {{ site.effective_date }}</p>
+<p class="meta">Word Puzzle on Android and iOS · Effective {{ site.effective_date }}</p>
+
+Word Puzzle is published by WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC, trading as WASP Tech Solution ([wasp.ae](https://wasp.ae)). In this policy "we" means WASP Tech Solution, and "the app" means Word Puzzle on Android and iOS.
 
 ## The short version
 
-Word Puzzle has no accounts, and we do not collect personal data ourselves. Your progress stays on your device. The ads that keep the game free are provided by Google AdMob, which may collect some data as described below.
+Word Puzzle has no accounts, and we do not collect personal data ourselves. Your progress stays on your device. The ads that keep the game free are provided by Google AdMob (Google Mobile Ads), which collects some data as described below.
 
-## What stays on your device
+## What is collected
 
-Your level, coins, streak, hints and settings (sound and haptics) are saved on your device only. We do not send them to any server, and we cannot see them. Uninstalling the app removes them.
+- **By us: nothing.** There is no account, sign-in or server of ours that stores your data. Your level, coins, streak, hints and settings (sound and haptics) are saved on your device only. We cannot see them.
+- **By Google, for ads.** Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP) may collect the advertising ID, device information (such as model, operating system and app version), usage data (such as ad views and interactions) and approximate location derived from your IP address.
 
-## Ads and Google AdMob
+## Why it is collected
 
-The game shows ads served by Google AdMob. To show and measure ads, Google and its partners may collect device identifiers (such as the advertising ID), approximate location derived from your IP address, and usage data such as ad interactions. We do not receive this data. Learn how Google uses data from partner apps at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+Google uses this data to show ads, to measure how ads perform, to prevent fraud and abuse, and to ask for and record your consent choice where the law requires it. We use no other analytics and run no other advertising or tracking tools.
+
+## Who it is shared with
+
+The data above goes to Google. We do not receive it, and we do not sell or share any data with anyone else. Learn how Google uses data from partner apps at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
+## How long it is kept
+
+On your device, your progress is kept until you clear the app data or uninstall the app. Data collected by Google is kept under Google's own retention policies, which we do not control.
+
+## Deleting your data
+
+- **On your device:** clear the app's data in your device settings, or uninstall the app. This removes all progress.
+- **Ad data:** use Google's ad controls at [myadcenter.google.com](https://myadcenter.google.com) to limit or reset ad personalization, and reset or delete your advertising ID in your device's system settings.
 
 ## Your choices
 
 - **Consent.** Where the law requires it (for example in the EEA and UK), the app asks for your consent through Google's User Messaging Platform (UMP) form before requesting ads.
-- **Change your mind.** Open **Settings → Privacy options** in the app to review or change your answer. The row appears where a consent choice applies.
+- **Withdraw consent.** Open **Settings → Privacy options** in the app to reopen the consent form and change or withdraw your answer. The row appears where a consent choice applies.
 - **iOS.** On iPhone and iPad, Apple's App Tracking Transparency prompt asks whether the app may track you across other companies' apps and websites. You can change this any time in the device's Settings.
 - **Device settings.** You can also reset or limit your advertising ID in your device's system settings.
 
@@ -35,4 +51,4 @@ If we change this policy, we will update the effective date above and publish th
 
 ## Contact
 
-Questions about privacy: [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
+Questions about privacy, or a request about your data: WASP Tech Solution, [wasp.ae](https://wasp.ae), or by email at [{{ site.contact_email }}](mailto:{{ site.contact_email }}).

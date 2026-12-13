@@ -13,3 +13,5 @@ A relaxing word-search game: find the hidden words of each category, earn coins,
 </div>
 
 Questions? Write to [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
+
+Word Puzzle is made by WASP Tech Solution.
