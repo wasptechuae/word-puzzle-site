@@ -20,3 +20,4 @@ details{background:var(--sunk);border-radius:14px;padding:4px 16px;margin:10px 0
 summary{cursor:pointer;font-weight:800;padding:10px 0}
 footer{text-align:center;color:#e4e9ff;padding:8px 16px 32px;font-size:15px;overflow-wrap:anywhere}
 footer a{color:#fff}
+.maker{display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-weight:700;margin-bottom:8px}.maker img{height:72px;width:auto}footer p{margin:4px 0}.legal{font-size:13px;opacity:.85}
