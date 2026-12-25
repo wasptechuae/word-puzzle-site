@@ -6,7 +6,7 @@ title: Privacy Policy
 
 <p class="meta">Word Puzzle on Android and iOS · Effective {{ site.effective_date }}</p>
 
-Word Puzzle is published by WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC, trading as WASP Tech Solution ([wasp.ae](https://wasp.ae)). In this policy "we" means WASP Tech Solution, and "the app" means Word Puzzle on Android and iOS.
+Word Puzzle is published by WASP TECH SOLUTIONS INFORMATION TECHNOLOGY L.L.C, trading as WASP Tech Solution ([wasp.ae](https://wasp.ae)). In this policy "we" means WASP Tech Solution, and "the app" means Word Puzzle on Android and iOS.
 
 ## The short version
 
